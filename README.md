@@ -3,11 +3,33 @@
 Created by **[Aditya Kaundal](https://github.com/adityakaundal28)**.
 
 A 114-second anime fan film set in the world of *Jujutsu Kaisen*, drawn, animated, scored and sung entirely in code.
-1920×1080, 24 fps, 2,736 frames, 37 shots, 160 BPM.
+1920×1080, 30 fps, 3,420 frames, 37 shots, 160 BPM.
 
 No image models, no image files, no samples, no text-to-speech, no fonts on screen: the picture is Python (numpy, opencv, scipy, pycairo, numba, Pillow) and the sound is zero-dependency JavaScript for Node.
 
 Unofficial fan work. *Jujutsu Kaisen* and its characters are by Gege Akutami; this project is not made or endorsed by the author or the rights holders.
+
+## Watch the film
+
+**[Watch the full film (MP4, 1920x1080, 1 min 54 s)](https://github.com/adityakaundal28/Animation-project/releases/latest)**
+
+## What's in the film
+
+| Time | Scene |
+|------|-------|
+| 0:00 | Cold open: a cursed spirit wakes in the dark, its wheel glowing |
+| 0:06 | Gojo lying in an open field, then a hard cut into black-and-white manga panels |
+| 0:18 | The whole team on a rooftop railing at sunset |
+| 0:20 | Nanami outside a bakery, bread under his arm |
+| 0:24 | Yuji in the shadows, a clenched fist, Nobara's nails in blue fire |
+| 0:42 | A full-speed run through a neon street |
+| 0:48 | Gojo raises two fingers and charges Hollow Purple |
+| 0:54 | Burning ruins, then three silhouettes walking through the rain |
+| 1:06 | Yuji in the rain, close to tears |
+| 1:12 | A red domain opens; Sukuna faces the wheeled shikigami |
+| 1:30 | The clash: red lightning, fire and shattering ground |
+| 1:42 | Megumi, Yuji and Nobara together in the snow |
+| 1:48 | Ink-brush ending on the kanji 兄 ("older brother") |
 
 ## Build
 
