@@ -1,4 +1,6 @@
-# 呪い / 祝い (Noroi / Iwai)
+# Animation Project
+
+Created by **[Aditya Kaundal](https://github.com/adityakaundal28)**.
 
 A 114-second anime fan film set in the world of *Jujutsu Kaisen*, drawn, animated, scored and sung entirely in code.
 1920×1080, 24 fps, 2,736 frames, 37 shots, 160 BPM.
@@ -9,7 +11,7 @@ Unofficial fan work. *Jujutsu Kaisen* and its characters are by Gege Akutami; th
 
 ## Build
 
-pycairo has no macOS wheel, so the environment comes from conda-forge ([micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html)). Run from the repository root. Sound needs Node 24 or newer.
+pycairo has no macOS wheel, so the environment comes from conda-forge ([micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html)). Run from the repository root, inside the `noroi-iwai-main/` folder. Sound needs Node 24 or newer.
 
 ```bash
 micromamba create -y -p .mm/env -c conda-forge python=3.12 numpy opencv pycairo scipy pillow numba ffmpeg pysoundfile
